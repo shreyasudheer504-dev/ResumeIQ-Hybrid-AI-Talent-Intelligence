@@ -950,9 +950,13 @@ Potential future improvements include:
 
 ---
 
-## 20. Author
+## 20. Group Members
 
-**Shreya Sudheer U**
+**1. Shreya Sudheer U**
+
+**2. Malavika P Raju**
+
+**3. Lakshmi Priya P V**
 
 Computer Science and Engineering
 
